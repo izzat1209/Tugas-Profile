@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Harmoni Ungu - Profil Musisi</title>
+		<!-- Bootstrap 5.3 CSS -->
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+		/>
+		<!-- Bootstrap Icons -->
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css"
+		/>
+	</head>
+	<body
+		style="
+			background: linear-gradient(135deg, #2e0b4f, #5e35b1);
+			min-height: 100vh;
+		"
+	>
+		<!-- Navbar -->
+		<nav
+			class="navbar navbar-expand-lg navbar-dark bg-dark bg-opacity-75 fixed-top"
+		>
+			<div class="container">
+				<a class="navbar-brand fw-bold" href="#">
+					<i class="bi bi-music-note-beamed me-2"></i>Harmoni Ungu
+				</a>
+				<button
+					class="navbar-toggler"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#navbarNav"
+				>
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="navbarNav">
+					<ul class="navbar-nav ms-auto">
+						<li class="nav-item">
+							<a class="nav-link active" href="#">Beranda</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="#music">Musik</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="#gallery">Galeri</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="#videos">Video</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="#contact">Kontak</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+
+		<!-- Hero Section -->
+		<section class="py-5 mt-5">
+			<div class="container py-5">
+				<div class="row justify-content-center">
+					<div class="col-lg-8 text-center">
+						<img
+							src="C:\Users\upgra\Downloads\WhatsApp Image 2025-08-19 at 08.25.51.jpeg"
+							alt="Musisi Profil"
+							class="rounded-circle border border-4 border-light shadow-lg mb-4"
+							style="width: 200px; height: 200px; object-fit: cover"
+						/>
+						<h1 class="display-4 fw-bold text-white mb-3">Izzati Jauhrusyafaf</h1>
+						<p class="lead text-white-50 mb-4">
+							Siswi SMK TEXMACO SEMARANG | Penggemar Musik
+						</p>
+						<div class="d-flex justify-content-center gap-3 mb-5">
+							<a href="#" class="btn btn-light btn-lg rounded-circle p-3 shadow-sm">
+								<i class="bi bi-spotify"></i>
+							</a>
+							<a href="#" class="btn btn-light btn-lg rounded-circle p-3 shadow-sm">
+								<i class="bi bi-youtube"></i>
+							</a>
+							<a href="#" class="btn btn-light btn-lg rounded-circle p-3 shadow-sm">
+								<i class="bi bi-instagram"></i>
+							</a>
+							<a href="#" class="btn btn-light btn-lg rounded-circle p-3 shadow-sm">
+								<i class="bi bi-apple"></i>
+							</a>
+						</div>
+						<a href="#music" class="btn btn-primary btn-lg px-4 py-3 shadow">
+							<i class="bi bi-headphones me-2"></i>Dengarkan Musik
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- About Section -->
+		<section class="py-5 bg-dark bg-opacity-25">
+			<div class="container py-4">
+				<div class="row justify-content-center">
+					<div class="col-lg-8 text-center">
+						<h2 class="text-white fw-bold mb-4 pb-2 border-bottom border-light">
+							Tentang Saya
+						</h2>
+						<p class="lead text-white">
+							Saya menyukai dan senang mendengarkan musik sejak saya beranjak usia 13
+                            tahun,saya menyukai musik karena bisa membuat saya gembira dan meningkatkan
+                            mood saya.
+						</p>
+						<p class="text-white-50">
+							Saya menyuikai semua genre musik seperti pop,rock,jazz,hip hop dan klasik.
+                            Artis yang saya sukai adalah boyband korea seperti BTS,NCT,TXT dan masih 
+                            banyak lagi,tetapi saya juga sangat menyukai lagu lagu dari artis Indonesia.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Music Section -->
+		<section id="music" class="py-5">
+			<div class="container py-4">
+				<h2
+					class="text-center text-white fw-bold mb-5 pb-3 border-bottom border-light"
+				>
+					Daftar Lagu
+				</h2>
+
+				<!-- Music Player -->
+				<div class="bg-dark bg-opacity-50 rounded-4 p-4 mb-5">
+					<div class="progress mb-3 bg-dark bg-opacity-75" style="height: 8px">
+						<div
+							class="progress-bar bg-primary"
+							role="progressbar"
+							style="width: 35%"
+						></div>
+					</div>
+					<div class="d-flex justify-content-center align-items-center gap-4 mb-3">
+						<button class="btn btn-light rounded-circle p-3">
+							<i class="bi bi-skip-start-fill"></i>
+						</button>
+						<button class="btn btn-primary rounded-circle p-4">
+							<i class="bi bi-play-fill fs-4"></i>
+						</button>
+						<button class="btn btn-light rounded-circle p-3">
+							<i class="bi bi-skip-end-fill"></i>
+						</button>
+					</div>
+					<p class="text-center text-white-50 mb-0">
+						Now Playing: Pergi Tak Meninggalkan | Ekhsan
+					</p>
+				</div>
+
+				<!-- Song Table -->
+				<div class="bg-dark bg-opacity-50 rounded-4 p-4">
+					<div class="table-responsive">
+						<table class="table table-dark table-hover table-striped align-middle">
+							<thead class="table-primary">
+								<tr>
+									<th>#</th>
+									<th>Judul Lagu</th>
+									<th>Album</th>
+									<th>Durasi</th>
+									<th>Tahun</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td>1</td>
+									<td><i class="bi bi-music-note-beamed me-2"></i>Kesan Pertama</td>
+									<td>Kesan Pertama</td>
+									<td>4:03</td>
+									<td>2020</td>
+								</tr>
+								<tr>
+									<td>2</td>
+									<td><i class="bi bi-music-note-beamed me-2"></i>Beatbox</td>
+									<td>Beatbox-The 2nd Album Repackage</td>
+									<td>3:25</td>
+									<td>2022</td>
+								</tr>
+								<tr>
+									<td>3</td>
+									<td><i class="bi bi-music-note-beamed me-2"></i>Mangu</td>
+									<td>Mangu</td>
+									<td>4:22</td>
+									<td>2023</td>
+								</tr>
+								<tr>
+									<td>4</td>
+									<td><i class="bi bi-music-note-beamed me-2"></i>Candy</td>
+									<td>Candy-Winter Special Mini Album</td>
+									<td>3:37</td>
+									<td>2022</td>
+								</tr>
+								<tr>
+									<td>5</td>
+									<td><i class="bi bi-music-note-beamed me-2"></i>Di Ujung Jalan</td>
+									<td>Perihal Besar</td>
+									<td>3:53</td>
+									<td>2013</td>
+								</tr>
+								<tr>
+									<td>6</td>
+									<td><i class="bi bi-music-note-beamed me-2"></i>Monolog</td>
+									<td>Walk the Talk</td>
+									<td>3:27</td>
+									<td>2018</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Gallery Section -->
+		<section id="gallery" class="py-5 bg-dark bg-opacity-25">
+			<div class="container py-4">
+				<h2
+					class="text-center text-white fw-bold mb-5 pb-3 border-bottom border-light"
+				>
+					Galeri
+				</h2>
+
+				<div class="row g-4">
+					<div class="col-md-4">
+						<div class="card border-0 shadow-lg overflow-hidden h-100">
+							<img
+								src="https://www.rollingstone.com/wp-content/uploads/2023/11/GettyImages-1591514009-1.jpg?w=1581&h=1054&crop=1"
+								class="card-img-top"
+								alt="Konser"
+								style="height: 250px; object-fit: cover"
+							/>
+							<div class="card-body bg-dark bg-opacity-75">
+								<h5 class="card-title text-white">Live Performance</h5>
+								<p class="card-text text-white-50">The Very First Night 'Labyrinth' live</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-4">
+						<div class="card border-0 shadow-lg overflow-hidden h-100">
+							<img
+								src="https://www.rollingstone.com/wp-content/uploads/2019/08/36664bf7-043a-4019-be59-4c6bf824c6ec.jpg?w=910&h=511&crop=1"
+								class="card-img-top"
+								alt="Studio"
+								style="height: 250px; object-fit: cover"
+							/>
+							<div class="card-body bg-dark bg-opacity-75">
+								<h5 class="card-title text-white">Studio Session</h5>
+								<p class="card-text text-white-50">
+									Proses rekaman album "Lover"
+								</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-4">
+						<div class="card border-0 shadow-lg overflow-hidden h-100">
+							<img
+								src="https://www.belfairdesigns.com/cdn/shop/files/taylor-swift-album-cover-diamond-art-kits-722697.jpg?v=1738911538&width=1445"
+								class="card-img-top"
+								alt="Album"
+								style="height: 250px; object-fit: cover"
+							/>
+							<div class="card-body bg-dark bg-opacity-75">
+								<h5 class="card-title text-white">Album Cover</h5>
+								<p class="card-text text-white-50">Desain cover album Diamond Painting</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-4">
+						<div class="card border-0 shadow-lg overflow-hidden h-100">
+							<img
+								src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTBzoBunPqueyDAIRB30iKCEzv43jJPQAwuQ&s"
+								class="card-img-top"
+								alt="Tour"
+								style="height: 250px; object-fit: cover"
+							/>
+							<div class="card-body bg-dark bg-opacity-75">
+								<h5 class="card-title text-white">World Tour</h5>
+								<p class="card-text text-white-50">Tur dunia tahun 2024</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-4">
+						<div class="card border-0 shadow-lg overflow-hidden h-100">
+							<img
+								src="https://cdns.klimg.com/merdeka.com/i/w/news/2012/09/23/93593/540x270/taylor-swift-memukau-penonton-di-festival-musik-iheartradio.jpg"
+								class="card-img-top"
+								alt="Crowd"
+								style="height: 250px; object-fit: cover"
+							/>
+							<div class="card-body bg-dark bg-opacity-75">
+								<h5 class="card-title text-white">Festival</h5>
+								<p class="card-text text-white-50">
+									Penampilan di festival iHeartRadio
+								</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-4">
+						<div class="card border-0 shadow-lg overflow-hidden h-100">
+							<img
+								src="https://pbs.twimg.com/media/FEIqNvkVEAAOQI8.jpg:large"
+								class="card-img-top"
+								alt="Backstage"
+								style="height: 250px; object-fit: cover"
+							/>
+							<div class="card-body bg-dark bg-opacity-75">
+								<h5 class="card-title text-white">Backstage</h5>
+								<p class="card-text text-white-50">Momen taylor swift sebelum penampilan</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Videos Section -->
+		<section id="videos" class="py-5">
+			<div class="container py-4">
+				<h2
+					class="text-center text-white fw-bold mb-5 pb-3 border-bottom border-light"
+				>
+					Video
+				</h2>
+
+				<div class="row g-4">
+					<div class="col-md-6">
+						<div class="card border-0 shadow-lg h-100">
+							<div class="ratio ratio-16x9">
+								<iframe
+									src=""C:\Users\upgra\Downloads\NeXGen - kesan pertama (musik video lirik).mp4""
+									title="YouTube video"
+									allowfullscreen
+								></iframe>
+							</div>
+							<div class="card-body bg-dark bg-opacity-75">
+								<h5 class="card-title text-white">Kesan Pertama - Nexgan</h5>
+								<p class="card-text text-white-50">
+									Video musik resmi dari nexgan
+								</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-6">
+						<div class="card border-0 shadow-lg h-100">
+							<div class="ratio ratio-16x9">
+								<iframe
+									src="C:\Users\upgra\Downloads\Naff – Kau Masih Kekasihku  Lirik Lagu.mp4"
+									title="YouTube video"
+									allowfullscreen
+								></iframe>
+							</div>
+							<div class="card-body bg-dark bg-opacity-75">
+								<h5 class="card-title text-white">Kau Masih Kekasihku - NaFF</h5>
+								<p class="card-text text-white-50">
+									Video musik resmi dari NaFF
+								</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-6">
+						<div class="card border-0 shadow-lg h-100">
+							<div class="ratio ratio-16x9">
+								<iframe
+									src="C:\Users\upgra\Downloads\Monolog.mp4"
+									title="YouTube video"
+									allowfullscreen
+								></iframe>
+							</div>
+							<div class="card-body bg-dark bg-opacity-75">
+								<h5 class="card-title text-white">Monolog - Pamungkas</h5>
+								<p class="card-text text-white-50">Video musik resmi dari Pamungkas</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-6">
+						<div class="card border-0 shadow-lg h-100">
+							<div class="ratio ratio-16x9">
+								<iframe
+									src="C:\Users\upgra\Downloads\Fearless (Taylor’s Version).mp4"
+									title="YouTube video"
+									allowfullscreen
+								></iframe>
+							</div>
+							<div class="card-body bg-dark bg-opacity-75">
+								<h5 class="card-title text-white">Fearless - Taylor Swift</h5>
+								<p class="card-text text-white-50">
+									Video musik resmi dari taylor swift
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Contact Section -->
+		<section id="contact" class="py-5 bg-dark bg-opacity-25">
+			<div class="container py-4">
+				<h2
+					class="text-center text-white fw-bold mb-5 pb-3 border-bottom border-light"
+				>
+					Kontak & Jadwal
+				</h2>
+
+				<div class="row g-4">
+					<div class="col-md-6">
+						<div class="card border-0 shadow-lg h-100">
+							<div class="card-body bg-dark bg-opacity-75">
+								<h4 class="card-title text-white mb-4 border-bottom pb-3">
+									Hubungi Saya
+								</h4>
+								<ul class="list-unstyled text-white">
+									<li class="mb-3">
+										<i class="bi bi-envelope me-2 text-primary"></i>
+										icec19388@gmail.com
+									</li>
+									<li class="mb-3">
+										<i class="bi bi-telephone me-2 text-primary"></i> +62 895-1337-3186
+									</li>
+									<li class="mb-4">
+										<i class="bi bi-geo-alt me-2 text-primary"></i> Semarang, Indonesia
+									</li>
+								</ul>
+								<div class="d-flex gap-3">
+									<a href="#" class="btn btn-light rounded-circle p-3">
+										<i class="bi bi-instagram"></i>
+									</a>
+									<a href="#" class="btn btn-light rounded-circle p-3">
+										<i class="bi bi-twitter"></i>
+									</a>
+									<a href="#" class="btn btn-light rounded-circle p-3">
+										<i class="bi bi-facebook"></i>
+									</a>
+									<a href="#" class="btn btn-light rounded-circle p-3">
+										<i class="bi bi-tiktok"></i>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-6">
+						<div class="card border-0 shadow-lg h-100">
+							<div class="card-body bg-dark bg-opacity-75">
+								<h4 class="card-title text-white mb-4 border-bottom pb-3">
+									Jadwal Konser Mendatang
+								</h4>
+								<div class="list-group">
+									<a
+										href="#"
+										class="list-group-item list-group-item-action bg-dark bg-opacity-50 text-white border-dark"
+									>
+										<div class="d-flex justify-content-between">
+											<span class="fw-bold">9 agust 2025</span>
+											<span>Panahan Stadion Pakansari, Bogor</span>
+										</div>
+									</a>
+									<a
+										href="#"
+										class="list-group-item list-group-item-action bg-dark bg-opacity-50 text-white border-dark"
+									>
+										<div class="d-flex justify-content-between">
+											<span class="fw-bold">24 may 2025</span>
+											<span>Taman Literasi Blok M, Semarang</span>
+										</div>
+									</a>
+									<a
+										href="#"
+										class="list-group-item list-group-item-action bg-dark bg-opacity-50 text-white border-dark"
+									>
+										<div class="d-flex justify-content-between">
+											<span class="fw-bold">27 sept 2025</span>
+											<span>Jakarta International Stadium, Jakarta</span>
+										</div>
+									</a>
+									<a
+										href="#"
+										class="list-group-item list-group-item-action bg-dark bg-opacity-50 text-white border-dark"
+									>
+										<div class="d-flex justify-content-between">
+											<span class="fw-bold">4-6 march 2023</span>
+											<span>ICE BSD, Jakarta</span>
+										</div>
+									</a>
+									<a
+										href="#"
+										class="list-group-item list-group-item-action bg-dark bg-opacity-50 text-white border-dark"
+									>
+										<div class="d-flex justify-content-between">
+											<span class="fw-bold">2 feb 2025</span>
+											<span>CBS, Jakarta</span>
+										</div>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Footer -->
+		<footer class="py-4 bg-dark bg-opacity-75">
+			<div class="container">
+				<div class="row align-items-center">
+					<div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+						<h4 class="text-white mb-3">
+							<i class="bi bi-music-note-beamed me-2"></i>Music Lovers
+						</h4>
+						<p class="text-white-50 mb-0">
+							Musik adalah bahasa universal umat manusia.
+						</p>
+					</div>
+
+					<div class="col-md-6 text-center text-md-end">
+						<p class="text-white-50 mb-2">
+							&copy; 2025 Izzati Jauhrusyafaf. Seluruh Hak Cipta Dilindungi.
+						</p>
+						<div class="d-flex justify-content-center justify-content-md-end gap-3">
+							<a href="#" class="btn btn-light rounded-circle p-2">
+								<i class="bi bi-spotify"></i>
+							</a>
+							<a href="#" class="btn btn-light rounded-circle p-2">
+								<i class="bi bi-youtube"></i>
+							</a>
+							<a href="#" class="btn btn-light rounded-circle p-2">
+								<i class="bi bi-instagram"></i>
+							</a>
+							<a href="#" class="btn btn-light rounded-circle p-2">
+								<i class="bi bi-apple"></i>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<!-- Bootstrap JS -->
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+		<script>
+			// Simple music player functionality
+			document.addEventListener("DOMContentLoaded", function () {
+				const playPauseBtn = document.querySelector(".btn-primary.rounded-circle");
+				const playIcon = playPauseBtn.querySelector("i");
+				const progressBar = document.querySelector(".progress-bar");
+				const nowPlaying = document.querySelector(".text-white-50.mb-0");
+				const tableRows = document.querySelectorAll("tbody tr");
+
+				let isPlaying = false;
+				let progress = 0;
+
+				// Play/Pause functionality
+				playPauseBtn.addEventListener("click", function () {
+					isPlaying = !isPlaying;
+					playIcon.classList.toggle("bi-play-fill", !isPlaying);
+					playIcon.classList.toggle("bi-pause-fill", isPlaying);
+
+					if (isPlaying) {
+						simulatePlayback();
+					}
+				});
+
+				// Simulate music playback progress
+				function simulatePlayback() {
+					if (isPlaying && progress < 100) {
+						progress += 0.5;
+						progressBar.style.width = progress + "%";
+						setTimeout(simulatePlayback, 100);
+					} else if (progress >= 100) {
+						isPlaying = false;
+						playIcon.classList.remove("bi-pause-fill");
+						playIcon.classList.add("bi-play-fill");
+						progress = 0;
+						progressBar.style.width = progress + "%";
+					}
+				}
+
+				// Table row click - change now playing
+				tableRows.forEach(row => {
+					row.addEventListener("click", function () {
+						const songTitle = this.cells[1].textContent;
+						const artist = "Alexandra Keys";
+						nowPlaying.textContent = `Now Playing: ${songTitle} - ${artist}`;
+						progress = 0;
+						progressBar.style.width = progress + "%";
+
+						if (!isPlaying) {
+							isPlaying = true;
+							playIcon.classList.remove("bi-play-fill");
+							playIcon.classList.add("bi-pause-fill");
+							simulatePlayback();
+						}
+					});
+				});
+			});
+		</script>
+	</body>
+</html>
